@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main() {
+    int n, i;
+    int pos_sum = 0;
+    int neg_sum = 0;
+    if (scanf("%d", &n) != 1) return 0;
+    int arr[n];
+    for (i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+        if (arr[i] > 0) {
+            pos_sum += arr[i];
+        } else if (arr[i] < 0) {
+            neg_sum += arr[i];
+        }
+    }
+    printf("%d\n", pos_sum);
+    printf("%d\n", neg_sum);
+
+    return 0;
+}
